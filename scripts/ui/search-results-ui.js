@@ -178,7 +178,7 @@ export class SearchResultsUI {
 
     // Add values
     for (const key of visibleColumns) {
-      const fieldElem = document.createElement('div');
+      const fieldElem = document.createElement(options?.fieldElement || 'h5');
       fieldElem.classList.add(`search-result-${key}`);
       switch (key) {
         case 'index': {
@@ -210,6 +210,7 @@ export class SearchResultsUI {
       acc[column] = SearchResultsUI.headerNames[column];
       return acc;
     }, {}), {
+      fieldElement: 'h4',
       controls: '<button inline>&#x2699;</button>',
     });
   }
