@@ -1,27 +1,23 @@
 # St. Gherasimus Library
 
-Library management UI for St. Gherasimus public library.
+A Greek-language catalog app for St. Gherasimus public library. It opens and exports Excel workbooks, searches the catalog, and shows book details.
 
-## Code structure in /scripts
+## Run locally
 
-### Main stack
-- ui - UI layer
-- services - common services, used by both UI and API
-- api - API layer
-- data-access - data layer
+From the repository root, start a static server and open `http://localhost:8000/` in a browser.
 
-### Supporting libraries
-- external - external libraries
-- utils.js - utility functions
+```sh
+python3 -m http.server 8000 --bind 127.0.0.1
+```
 
-## Backlog
+The app uses browser JavaScript modules and a bundled spreadsheet library.
 
-- [ ] Save books to local storage (when database is stable enough)
-- [ ] Add show/hide column ui
-- [ ] Search by visible columns
-- [ ] Add show book details ui
-- [ ] Test on Windows
-- [ ] Show welcome screen if no data
-- [x] Download xlsx functionality (v2.0)
-- [x] Fix FOUC somehow, if a non-hack way exists (v1.2)
-- [x] Release v1.0 (v1.1)
+## Documentation
+
+- [Catalog operator guide](docs/catalog-guide.md)
+- [Contributing](CONTRIBUTING.md)
+
+## GitHub
+
+- [Repository](https://github.com/PwnzorBot4000/st-gherasimus-library)
+- [Project board](https://github.com/users/PwnzorBot4000/projects/2/views/1) (private)
